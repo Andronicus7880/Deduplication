@@ -1,0 +1,22 @@
+C:\Users\user\Documents\deduplicate>py deduplicate.py pubmed_block_a_f_export.ris scopus_block_a_f_export.ris wos_block_a_f_export.ris wos_block_a_f_export_2.ris wos_block_a_f_export_3.ris --outdir results
+Records exported:
+  PubMed   1010
+  Scopus   2300
+  WoS      2650
+  TOTAL    5960
+
+Unique papers after deduplication: 3657
+Duplicates removed: 2303
+
+Overlap (unique papers found in):
+  PubMed + Scopus + WoS     723
+  Scopus + WoS              584
+  PubMed + Scopus           265
+  PubMed + WoS              4
+  WoS                       1336
+  Scopus                    727
+  PubMed                    18
+
+Saved to C:\Users\user\Documents\deduplicate\results
+
+C:\Users\user\Documents\deduplicate>
